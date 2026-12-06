@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-rail]').forEach(function(button){button.addEventListener('click',function(){var rail=document.getElementById(button.dataset.rail);if(rail)rail.scrollBy({left:Number(button.dataset.direction)*rail.clientWidth*.8,behavior:'smooth'});});});
