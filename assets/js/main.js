@@ -55,7 +55,7 @@
       el.style.cursor = 'zoom-in';
       el.addEventListener('click', function (e) {
         e.preventDefault();
-        lbImg.src = img.currentSrc || img.src;
+        lbImg.src = img.src;
         lbImg.alt = img.alt || '';
         overlay.classList.add('open');
         document.body.style.overflow = 'hidden';

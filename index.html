@@ -307,7 +307,7 @@ footer{display:flex;justify-content:space-between;max-width:var(--max);margin:0 
   <div class="hero-visual">
     <div class="hero-blob"></div>
     <div class="hero-photo">
-      <img src="assets/img/profile.jpg" alt="冯璐 Lulu"/>
+      <picture style="display:contents"><source media="(max-width:700px)" srcset="assets/img/mobile/profile.webp"/><img src="assets/img/profile.jpg" alt="冯璐 Lulu"/></picture>
     </div>
   </div>
 </section>
@@ -325,7 +325,7 @@ footer{display:flex;justify-content:space-between;max-width:var(--max);margin:0 
 
     <div class="feat">
       <a class="feat-item" href="project-clink.html">
-        <div class="feat-media"><img src="assets/img/clink-cheers.jpg" alt="碰杯LAB 活动现场"/></div>
+        <div class="feat-media"><picture style="display:contents"><source media="(max-width:700px)" srcset="assets/img/mobile/clink-cheers.webp"/><img src="assets/img/clink-cheers.jpg" alt="碰杯LAB 活动现场"/></picture></div>
         <div class="feat-body">
           <div class="feat-kicker"><span class="feat-num">01</span><span class="feat-rule"></span><span class="feat-cat">自有品牌 · 从 0 到 1</span></div>
           <h3 class="feat-name">碰杯LAB</h3>
@@ -336,7 +336,7 @@ footer{display:flex;justify-content:space-between;max-width:var(--max);margin:0 
 
       <div class="feat-group">
         <a class="feat-item reverse" href="project-workshop.html">
-          <div class="feat-media"><img src="assets/img/workshop-main.jpg" alt="AI Workshop 现场"/></div>
+          <div class="feat-media"><picture style="display:contents"><source media="(max-width:700px)" srcset="assets/img/mobile/workshop-main.webp"/><img src="assets/img/workshop-main.jpg" alt="AI Workshop 现场"/></picture></div>
           <div class="feat-body">
             <div class="feat-kicker"><span class="feat-num">02</span><span class="feat-rule"></span><span class="feat-cat">AI 工作坊 · 从 0 到 1</span></div>
             <h3 class="feat-name">AI Workshop</h3>
@@ -591,7 +591,7 @@ footer{display:flex;justify-content:space-between;max-width:var(--max);margin:0 
   </footer>
 </div>
 
-<script src="assets/js/main.js"></script>
+<script src="assets/js/main.js?v=mobile-20261207-3"></script>
 <script>
 (function(){
   const toggles=[...document.querySelectorAll('.toggle-item')];

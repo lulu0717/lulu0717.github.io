@@ -1145,3 +1145,25 @@ button.press-card:focus-visible{outline:2px solid var(--gold);outline-offset:4px
   footer{flex-direction:row;align-items:center;justify-content:space-between;text-align:left;gap:16px;padding:20px 24px}
   footer span:last-child{margin-left:auto;text-align:right;white-space:nowrap}
 }
+
+/* Mobile follow-up: full-width photograph, stacked AI headings and calm contact alignment. */
+.taiwan-press-mobile,.ai-lab-page .ai-visit-mobile{display:none}
+@media(max-width:700px){
+ .clink-page .img-grid.photo-grid.small.three{grid-template-columns:minmax(0,1fr)}
+ .clink-page .img-grid.photo-grid.small.three>figure:first-child{width:100%;max-width:none}
+ .clink-page .taiwan-collab-original{display:none}
+ .clink-page .press-grid>.taiwan-press-mobile{display:flex;margin:0}
+ .workshop-page .img-grid.two.photo-grid.small{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .workshop-page .img-grid.two.photo-grid.small img{aspect-ratio:4/3;object-fit:cover}
+ .about-page .about-contact-details>h3{display:none}
+ .about-page .about-contact-panel{text-align:center;justify-items:center;gap:28px}
+ .about-page .about-wechat-code{justify-self:center}
+ .about-page .about-contact-texture{font-size:clamp(60px,17vw,92px);padding:24px;color:rgba(139,111,71,.12);opacity:1}
+ .ai-lab-page .ai-product{padding:52px 0 70px}
+ .ai-lab-page .ai-product+.ai-product{padding-top:72px;border-top:1px solid var(--line)}
+ .ai-lab-page .ai-product-head{display:flex;flex-direction:column;align-items:stretch;gap:18px;margin-bottom:26px}
+ .ai-lab-page .ai-index{font-size:3.2rem;line-height:1;color:var(--brown);opacity:.55;padding:0}
+ .ai-lab-page .ai-product-head .aph{flex-basis:auto}
+ .ai-lab-page .ai-product-head>.ai-visit{display:none}
+ .ai-lab-page .ai-product>.ai-visit-mobile{display:inline-flex;margin:22px 0 0;padding:8px 18px;font-size:.8rem}
+}
