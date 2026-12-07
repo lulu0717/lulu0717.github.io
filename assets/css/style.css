@@ -1195,3 +1195,10 @@ button.press-card:focus-visible{outline:2px solid var(--gold);outline-offset:4px
  .about-page .about-contact-texture span:first-child{display:block;position:absolute;top:220px;right:-18px;width:calc(100% + 12px);text-align:right;transform:rotate(-4deg)}
  .about-page .about-contact-texture span:last-child{position:absolute;bottom:78px;left:-14px;text-align:left;transform:rotate(3deg)}
 }
+
+/* Keep mobile background lettering upright and entirely inside the page. */
+@media(max-width:700px){
+ .about-page .about-contact-texture span:first-child{left:24px;right:24px;width:auto;transform:none;overflow-wrap:anywhere}
+ .about-page .about-contact-texture span:last-child{left:24px;right:24px;width:auto;transform:none;overflow-wrap:anywhere}
+}
+@media(max-width:700px){.about-page .about-contact-texture{font-size:clamp(40px,12vw,56px)}.about-page .about-contact-texture span:first-child,.about-page .about-contact-texture span:last-child{overflow-wrap:normal}}
