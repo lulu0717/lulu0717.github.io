@@ -1182,3 +1182,16 @@ button.press-card:focus-visible{outline:2px solid var(--gold);outline-offset:4px
 }
 
 @media(max-width:700px){.about-page .about-contact-texture span:last-child{position:absolute;bottom:24px;left:24px}.about-page .about-texture-pause{overflow-wrap:normal}}
+
+/* Mobile review: captions fill their cards; actions sit below media; equal-scale free background type. */
+@media(max-width:700px){
+ .pingan-page .pingan-online>figure,.pingan-page .pingan-online>.case-media-link figure{display:flex;flex-direction:column;height:100%;background:var(--card)}
+ .pingan-page .pingan-online>figure>figcaption,.pingan-page .pingan-online>.case-media-link figcaption{flex:1;background:var(--card)}
+ .ai-lab-page .ai-linked-media{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+ .ai-lab-page .ai-linked-media>.ai-visit-mobile{position:static;align-self:flex-end;margin:0;box-shadow:none}
+ .about-page .about-texture-pause{display:none}
+ .about-page .about-connect>.wrap{gap:130px}
+ .about-page .about-contact-texture{display:block;font-size:clamp(52px,15vw,70px);line-height:1.02;padding:0;color:rgba(139,111,71,.11)}
+ .about-page .about-contact-texture span:first-child{display:block;position:absolute;top:220px;right:-18px;width:calc(100% + 12px);text-align:right;transform:rotate(-4deg)}
+ .about-page .about-contact-texture span:last-child{position:absolute;bottom:78px;left:-14px;text-align:left;transform:rotate(3deg)}
+}
