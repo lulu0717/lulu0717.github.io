@@ -1167,3 +1167,18 @@ button.press-card:focus-visible{outline:2px solid var(--gold);outline-offset:4px
  .ai-lab-page .ai-product-head>.ai-visit{display:none}
  .ai-lab-page .ai-product>.ai-visit-mobile{display:inline-flex;margin:22px 0 0;padding:8px 18px;font-size:.8rem}
 }
+
+/* Mobile polish: clear media actions, full-width group photo and quiet contact texture. */
+.about-texture-pause{display:none}
+@media(max-width:700px){
+ .ai-lab-page .ai-product+.ai-product{border-top:0}
+ .ai-lab-page .ai-linked-media{position:relative}
+ .ai-lab-page .ai-linked-media>.ai-visit-mobile{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;justify-content:center;min-height:40px;margin:0;padding:9px 18px;background:var(--dark);border-color:var(--dark);color:var(--cream);font-size:.82rem;line-height:1.4;box-shadow:0 4px 16px rgba(44,36,22,.18);z-index:2}
+ .workshop-page .img-grid.two.photo-grid.small>figure.wide{grid-column:1/-1;width:100%}
+ .workshop-page .img-grid.two.photo-grid.small>figure.wide img{aspect-ratio:16/9}
+ .about-page .contact-arrow-desktop{display:none}
+ .about-page .about-contact-texture span:first-child{display:none}
+ .about-page .about-texture-pause{display:block;margin:30px 0 0;color:rgba(139,111,71,.12);font-family:"Helvetica Neue",Arial,sans-serif;font-size:clamp(34px,10.5vw,48px);font-weight:600;line-height:1.02;letter-spacing:-.05em;text-align:right;pointer-events:none;user-select:none}
+}
+
+@media(max-width:700px){.about-page .about-contact-texture span:last-child{position:absolute;bottom:24px;left:24px}.about-page .about-texture-pause{overflow-wrap:normal}}
