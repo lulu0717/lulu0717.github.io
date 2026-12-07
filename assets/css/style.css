@@ -1079,3 +1079,69 @@ button.press-card:focus-visible{outline:2px solid var(--gold);outline-offset:4px
 
 .about-page .about-capabilities{padding-bottom:140px}
 @media(max-width:600px){.about-page .about-capabilities{padding-bottom:80px}}
+
+/* Mobile refinements, December 2026. All overrides are scoped below 701px. */
+@media(max-width:700px){
+  .page-hero .lead{font-size:1.02rem;line-height:1.9}
+  .page-hero .lead br,.case-hero .summary br{display:none}
+  .clink-page .photo-grid.three{grid-template-columns:minmax(0,1fr)}
+  .clink-page .photo-grid.three>figure:not(:first-child){display:none}
+  .clink-page .photo-grid.three img{aspect-ratio:16/10;object-fit:cover}
+  .clink-page .poster-grid{display:flex;gap:16px;overflow-x:auto;padding:4px 2px 16px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+  .clink-page .poster-grid>figure{flex:0 0 158px;scroll-snap-align:start}
+  .clink-page .stat-strip{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:24px 0}
+  .clink-page .stat{padding:18px 16px}
+  .clink-page .stat strong{font-size:1.55rem}
+  .clink-page .stat span{font-size:.76rem}
+  .clink-page .people-row{grid-template-columns:minmax(0,1fr);gap:20px}
+  .clink-page .people-row .block-text{max-width:none}
+  .clink-page .people-photos{width:100%;max-width:none;grid-template-columns:minmax(0,1fr)}
+  .clink-page .people-photos img{aspect-ratio:16/9;object-fit:cover}
+  .clink-page .qr-panel{justify-self:center}
+  .clink-page .collab-grid.with-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .clink-page .collab-item{padding:16px 14px}
+  .clink-page .collab-item strong{font-size:.85rem}
+  .clink-page .collab-item span{font-size:.82rem;line-height:1.75}
+  .clink-page .collab-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .clink-page .press-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .clink-page .press-grid>.press-card{width:100%;min-width:0}
+  .clink-page .press-thumb img{height:140px}
+  .clink-page .press-body{padding:12px}
+  .clink-page .press-body strong{font-size:.84rem}
+  .clink-page .press-body span,.clink-page .press-body em{font-size:.72rem}
+  .clink-page .block-label{white-space:normal;overflow-wrap:anywhere;font-size:.72rem;letter-spacing:.1em}
+  .pingan-page .img-grid,.peng-page .img-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .pingan-page .img-grid img,.peng-page .img-grid img{height:auto;aspect-ratio:16/10;object-fit:cover}
+  .pingan-page .strategy-gallery img,.peng-page .peng-strategy-gallery img{object-fit:contain}
+  .pingan-page .pingan-online img{height:150px;aspect-ratio:auto}
+  .pingan-page .img-grid figcaption,.peng-page .img-grid figcaption{font-size:.7rem;padding:8px 10px}
+  .pingan-page .pingan-video-card span{font-size:.78rem;padding:10px 10px 0}
+  .pingan-page .pingan-video-card em{font-size:.72rem;padding:6px 10px 12px}
+  .ai-lab-page .ai-product{padding:36px 0 40px}
+  .ai-lab-page .ai-product-head{display:grid;grid-template-columns:32px minmax(0,1fr);align-items:start;gap:10px 14px;margin-bottom:22px}
+  .ai-lab-page .ai-index{font-size:1.65rem;line-height:1.2;padding-top:2px}
+  .ai-lab-page .ai-product-head .aph{min-width:0}
+  .ai-lab-page .ai-kicker{font-size:.68rem;letter-spacing:.1em}
+  .ai-lab-page .ai-product-head h2{font-size:1.4rem;margin-bottom:8px}
+  .ai-lab-page .ai-product-head .ai-tagline{font-size:.9rem;line-height:1.85}
+  .ai-lab-page .ai-visit{grid-column:2;justify-self:start;margin:2px 0 0;padding:8px 16px;font-size:.8rem}
+  .ai-lab-page .ai-story-grid{gap:18px;margin-top:24px;padding-top:22px}
+  .ai-lab-page .ai-story-grid section+section{padding-top:18px}
+  .ai-lab-page .ai-story-grid h3{font-size:.78rem;line-height:1.6;margin-bottom:8px}
+  .ai-lab-page .ai-story-grid p{font-size:.88rem;line-height:1.9}
+  .ai-lab-page .ai-product-meta{font-size:.72rem;line-height:1.7;margin-top:20px}
+  .about-page .about-hero p:not(.section-label){font-size:.94rem;line-height:1.95}
+  .about-page .about-connect{padding:56px 24px 64px}
+  .about-page .about-connect>.wrap{gap:36px;min-width:0}
+  .about-page .about-connect-intro h2{font-size:1.5rem;line-height:1.6;margin-bottom:22px}
+  .about-page .about-connect-intro>p:not(.section-label){font-size:.9rem;line-height:1.95}
+  .about-page .about-connect-intro>p br{display:none}
+  .about-page .about-contact-panel{grid-template-columns:minmax(0,1fr);gap:30px}
+  .about-page .about-direct-contacts{gap:24px}
+  .about-page .about-direct-contacts a{font-size:.94rem}
+  .about-page .about-wechat-code{justify-self:start}
+  .about-page .about-wechat-code img{width:136px;height:136px}
+  .about-page .about-contact-texture{font-size:clamp(38px,10vw,64px);padding:24px;opacity:.65}
+  footer{flex-direction:row;align-items:center;justify-content:space-between;text-align:left;gap:16px;padding:20px 24px}
+  footer span:last-child{margin-left:auto;text-align:right;white-space:nowrap}
+}

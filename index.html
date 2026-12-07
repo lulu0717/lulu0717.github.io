@@ -252,6 +252,20 @@ footer{display:flex;justify-content:space-between;max-width:var(--max);margin:0 
   .slide-body{padding:18px 20px 20px}
   .ai-name{font-size:1.08rem}
 }
+/* Mobile refinements only; desktop composition stays unchanged. */
+@media(max-width:700px){
+  .feat-item,.feat-item.reverse{grid-template-columns:minmax(0,1fr);gap:22px}
+  .feat-item .feat-media,.feat-item.reverse .feat-media{order:-1;width:100%}
+  .feat-desc,.works-head .section-intro{font-size:.98rem;line-height:1.9;max-width:none}
+  .works-head .section-intro br,#ai .section-intro br{display:none}
+  #content .section-title,#ai .section-title{font-size:1.5rem}
+  #content .section-intro,#ai .section-intro{font-size:.94rem;line-height:1.85}
+  .content-index a{grid-template-columns:30px minmax(0,1fr) 18px;gap:12px;padding:18px 0}
+  .ci-name{font-size:.94rem}.ci-desc{font-size:.78rem}
+  .ai-name{font-size:1rem}.ai-desc{font-size:.86rem}
+  footer{flex-direction:row;align-items:center;justify-content:space-between;gap:16px;text-align:left;padding:20px 22px}
+  footer span:last-child{margin-left:auto;text-align:right;white-space:nowrap}
+}
 </style>
 </head>
 <body>
